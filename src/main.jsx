@@ -1,6 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { inject } from '@vercel/analytics';
 import './styles.css';
+
+inject();
 
 const PALETTES = [
   ['#ff2ca8', '#00e5ff', '#ffca3a', '#171a45', '#f3efff'],
